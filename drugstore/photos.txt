@@ -1,0 +1,146 @@
+Photo credits
+
+package: "AmazonBasics Moving Boxes with Handles - Medium, 10-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81RjmiH-DgL)
+Changes: background removed
+
+ibuprofen: "Amazon Basic Care Ibuprofen Tablets 200 mg, Pain Reliever/Fever Reducer (NSAID), 500 Count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71rBmjlZOHL)
+Changes: background removed, third-party label covered with a plain one
+
+pillBottle: "Amazon Basic Care Ibuprofen Tablets 200 mg, Pain Reliever/Fever Reducer (NSAID), 500 Count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71rBmjlZOHL)
+Changes: background removed, third-party label covered with a plain one
+
+vitamins: "Amazon Elements Vegan Biotin 5000 µg – Haar, Haut, Nägel – 130 Kapseln (4 Monate) (Verpackung kann variieren)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71h2gXYuSxL)
+Changes: background removed, third-party label covered with a plain one
+
+bottle: "Basic Care Daytime Cold & Flu Severe, 12 Fl. Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61Gj3xzJNJL)
+Changes: background removed, third-party label covered with a plain one, recolored
+
+tube: "Amazon-märke: Solimo – SUN – solkräm för ansiktet LSF 30, med vitamin E, antioxidant (4 x 50 ml)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61x-d+zr87L)
+Changes: background removed, third-party label covered with a plain one
+
+bandage: "Amazon Brand - Solimo Flexible Fabric Adhesive Bandages - One Size, 100 count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71caTGQel-L)
+Changes: background removed, third-party label covered with a plain one
+
+gauze: "Amazon Brand - Solimo Self-Adhering Bandage, 4" x 5' Roll (2 Pack)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71fK+5Uu80L)
+Changes: background removed
+
+cotton: "Amazon Brand - Solimo Cotton Balls - 100 Units" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71Zx1u+roQL)
+Changes: background removed, third-party label covered with a plain one
+
+nitrile: "AmazonBasics Powder Free Disposable Nitrile Gloves, 5 mil, Blue, Size XS, 100 per Pack, 10-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 5159tQTf1dL)
+Changes: background removed
+
+thermometer: "HealthWise 2-Second Digital Thermometer" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71kQbrquZmL)
+Changes: background removed
+
+sanitizer: "Amazon Brand - Solimo Advanced Hand Sanitizer with Vitamin E (institutional size), Original Scent, Pump Bottle, 67.6 Fl Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71u6OK6Ad6L)
+Changes: background removed, third-party label covered with a plain one
+
+tissues: "AmazonBasics Toallas facialas, caja plana, 2 capas, blanco, 30 cajas" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 7126TnuSIIL)
+Changes: background removed
+
+lotion: "Amazon Brand - Solimo Aloe Cool Hand & Body Lotion, 24.5 fl oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71sszyfKq3L)
+Changes: background removed, third-party label covered with a plain one
+
+sunscreen: "Amazon-märke: Solimo – SUN – solkräm för ansiktet LSF 30, med vitamin E, antioxidant (4 x 50 ml)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61x-d+zr87L)
+Changes: background removed, third-party label covered with a plain one
+
+coughSyrup: "Basic Care Daytime Cold & Flu Severe, 12 Fl. Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61Gj3xzJNJL)
+Changes: background removed, third-party label covered with a plain one, recolored
+
+antacid: "365 Everyday Value, Antacid 1000, 160 ct" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81mS2Sy0UIL)
+Changes: background removed, third-party label covered with a plain one
+
+acetaminophen: "Amazon Basic Care Ibuprofen Tablets 200 mg, Pain Reliever/Fever Reducer (NSAID), 500 Count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71rBmjlZOHL)
+Changes: background removed, third-party label covered with a plain one
+
+aspirin: "Amazon Brand - Solimo Men's One Daily Multivitamin Multimineral, 365 Tablets, Value Size - One Year Supply" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 6136yw+GG+L)
+Changes: background removed, third-party label covered with a plain one
+
+spray: "Amazon Brand - Solimo 50% Isopropyl Alcohol First Aid Antiseptic Spray Bottle, 4 Fluid Ounces (Pack of 12)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81S6R9lwX6L)
+Changes: background removed, one bottle cut from the photo, third-party label covered with a plain one
+
+acidReducer: "Amazon Basic Care Original Strength Famotidine Tablets, 10 mg, Acid Reducer for Heartburn Relief, 30 Count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 6126+hEUK1L)
+Changes: background removed, third-party label covered with a plain one
+
+hydrocortisone: "Amazon-märke: Solimo – SUN – solkräm för ansiktet LSF 30, med vitamin E, antioxidant (4 x 50 ml)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61x-d+zr87L)
+Changes: background removed, third-party label covered with a plain one
+
+vitaminD: "Amazon Elements Vitamin D3, 5000 IU, 180 Softgels, 6 month supply (Packaging may vary), Supports Strong Bones and Immune Health" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71g+uzaJ1HL)
+Changes: background removed, third-party label covered with a plain one
+
+liquidRed: "Basic Care Daytime Cold & Flu Severe, 12 Fl. Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61Gj3xzJNJL)
+Changes: background removed, third-party label covered with a plain one, recolored
+
+liquidOrange: "Basic Care Daytime Cold & Flu Severe, 12 Fl. Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61Gj3xzJNJL)
+Changes: background removed, third-party label covered with a plain one, recolored
+
+naproxen: "Amazon Basic Care Ibuprofen Tablets 200 mg, Pain Reliever/Fever Reducer (NSAID), 500 Count" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71rBmjlZOHL)
+Changes: background removed, third-party label covered with a plain one
+
+fiber: "365 Everyday Value, Antacid 1000, 160 ct" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81mS2Sy0UIL)
+Changes: background removed, third-party label covered with a plain one, cap as in the photo
+
+vitaminC: "Amazon Elements Vegan Biotin 5000 µg – Haar, Haut, Nägel – 130 Kapseln (4 Monate) (Verpackung kann variieren)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71h2gXYuSxL)
+Changes: background removed, third-party label covered with a plain one
+
+omega: "Amazon Brand - Solimo Coenzyme Q10 400 mg - Normal Energy Production, Supports Cardiovascular Health* - 2 Month Supply (60 Softgels)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 5156u4vvhOL)
+Changes: background removed, third-party label covered with a plain one

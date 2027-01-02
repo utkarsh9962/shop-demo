@@ -1,0 +1,121 @@
+Photo credits
+
+package: "AmazonBasics Moving Boxes with Handles - Medium, 10-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81RjmiH-DgL)
+Changes: background removed
+
+croissant: "Croissant (52332513223)" by Choo Yut Shing from Singapore, Singapore
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Croissant_(52332513223).jpg
+Changes: background removed
+
+wheat: "A round loaf of bread with a cross-shaped…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/96468a2130/
+Changes: background removed, loaf cut from the photo
+
+rye: "Oops (4271946376)" by jeffreyw
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Oops_(4271946376).jpg
+Changes: background removed
+
+baguette: "Fresh Prepared, Ciabatta Loaf, 16.6 Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 41q0BIlGY6L)
+Changes: background removed
+
+buns: "Plain golden-brown bread buns cooling on a metal…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/9066a1537c/
+Changes: background removed, warmer color
+
+pretzel: "Another edible pretzel (-2,3,7) link" by Alejo7797
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Another_edible_pretzel_(-2,3,7)_link.png
+Changes: background removed
+
+almondCroissant: "Almond Croissant (53378640779)" by Choo Yut Shing
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Almond_Croissant_(53378640779).jpg
+Changes: background removed
+
+roll: "Golden-brown spiral cinnamon roll buns with raisins and…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/7736a28fbe/
+Changes: background removed, one roll cut from the photo, warmer color
+
+donut: "Fresh Prepared, Glazed Ring Donut" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 31Go9r192tL)
+Changes: background removed
+
+muffin: "Carrot Pineapple Sunshine Muffins (140491225)" by J Doll
+License: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Carrot_Pineapple_Sunshine_Muffins_(140491225).jpeg
+Changes: background removed
+
+cupcake: "Fresh Prepared, Chocolate Cake Chocolate Iced Cupcake, 2.5 Oz (1 Count)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81VJJVSa8iL)
+Changes: background removed
+
+cake: "Chocolate Mousse Cake" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 51Aucq7j7LL)
+Changes: background removed
+
+cakeVanilla: "Fresh Prepared, White Vanilla Cake, 6 inch Round, 20 Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81gS5mrB03L)
+Changes: background removed
+
+cakeRed: "Fresh Prepared, Red Velvet Cake, 6 inch Round, 20 Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71bQ6AkuU4L)
+Changes: background removed
+
+cheesecake: "Fresh, Strawberry Swirl Cheesecake, Single Slice, 4.4 Oz" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71ripB5+2GL)
+Changes: background removed
+
+tart: "Fresh Prepared, Lemon Meringue Pie" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71UZ17lyimL)
+Changes: background removed
+
+cookie: "Fresh Prepared, Jumbo Oatmeal Raisin Cookie, 2.5 Oz (1 Count)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 91JHdBBL-DL)
+Changes: background removed
+
+cookieOat: "Close-up of a tray with freshly baked cookies,…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/1866a2145b/
+Changes: background removed, cropped
+
+macaron: "Fresh Prepared, Macaron, Chocolate, 2.1 Oz (3 Count)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 7117CBwG9TL)
+Changes: background removed
+
+coldBrew: "Blue Bottle, Kyoto Style Ice Coffee (5909775445)" by Kenny Louie from Vancouver, Canada
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Blue_Bottle,_Kyoto_Style_Ice_Coffee_(5909775445).jpg
+Changes: background removed
+
+coffee: "Cup of latte with straw (Unsplash)" by Thomas Vimare vimarethomas
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Cup_of_latte_with_straw_(Unsplash).jpg
+Changes: background removed
+
+juice: "A clear glass filled with bright yellow orange…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/60679c9348/
+Changes: background removed, warmer color
+
+milk: "Amazon Brand - Happy Belly 2% Reduced Fat Milk, Gallon, 128 Ounces" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 510tpsjC8YL)
+Changes: background removed, third-party label covered with a plain one

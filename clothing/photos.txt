@@ -1,0 +1,156 @@
+Photo credits
+
+package: "AmazonBasics Moving Boxes with Handles - Medium, 10-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81RjmiH-DgL)
+Changes: background removed
+
+shirt: "Hemd" by Ryj
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Hemd.jpg
+Changes: background removed, recolored
+
+tee: "02123jfClothes shirts pants in Philippinesfvf 05" by Judgefloro
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_05.jpg
+Changes: background removed, recolored, print removed
+
+trousers: "Broek , U.S., khaki - Vrijheidsmuseum Groesbeek 3.1.382" by Chris Booms
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Broek_,_U.S.,_khaki_-_Vrijheidsmuseum_Groesbeek_3.1.382.jpg
+Changes: background removed
+
+jeans: "Byxor, jeans, för kvinna, av diagonalkypertvävd bomull, indigofärgad varp med vitt inslag - Nordiska museet - NM.0305556 (2)" by Elisabeth Eriksson
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Byxor,_jeans,_f%C3%B6r_kvinna,_av_diagonalkypertv%C3%A4vd_bomull,_indigof%C3%A4rgad_varp_med_vitt_inslag_-_Nordiska_museet_-_NM.0305556_(2).jpg
+Changes: background removed
+
+jacket: "Canadienne civile ayant appartenu à Bertrand Branet, 2002.2151(3)" by Unknown author
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Canadienne_civile_ayant_appartenu_%C3%A0_Bertrand_Branet,_2002.2151(3).jpg
+Changes: background removed, recolored
+
+cardigan: "Kofta, cardigan, av beige lammull - Nordiska museet - NM.0271391 (1)" by Elisabeth Eriksson
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Kofta,_cardigan,_av_beige_lammull_-_Nordiska_museet_-_NM.0271391_(1).jpg
+Changes: background removed, recolored
+
+dress: "Avondjurk, circa 1955 - Vrijheidsmuseum Groesbeek 3.2.349" by Chris Booms
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Avondjurk,_circa_1955_-_Vrijheidsmuseum_Groesbeek_3.2.349.jpg
+Changes: background removed, recolored
+
+partyDress: "Avondjurk, circa 1955 - Vrijheidsmuseum Groesbeek 3.2.348" by Chris Booms
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Avondjurk,_circa_1955_-_Vrijheidsmuseum_Groesbeek_3.2.348.jpg
+Changes: background removed
+
+scarf: "Thirty Five Kent Men's Cashmere Chain Cable Scarf, Denim" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 915+rMgL2xL)
+Changes: background removed
+
+beanie: "Goodthreads Men's Soft Cotton Washed Beanie, Solid Olive, one Size" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 91LNPp0ceDL)
+Changes: background removed
+
+hat: "EMWM Women's Sun Straw Hat, Foldable UPF50+ Cute Bowtie UV Hat Packable Floppy Fishing Hat Wide Brim UV Hat Summer Beach Fedora Drawstring Hat for Women Teen Girls Honeymoon Travel Creamy White" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61lrKbyQouL)
+Changes: background removed
+
+kidsBoots: "Amazon Essentials Harper Rain Boot, Pink, 8 Toddler" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61c+rc2aYYL)
+Changes: background removed
+
+kidsShoes: "RED WAGON Twin Elastic Skate, Boys’ Low-Top Plimsoll Beige (Sand) 4 UK (37 EU)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61pCxghF79L)
+Changes: background removed
+
+flats: "Simple Joys by Carter's Ana Ballet Flat, rose, M Toddler" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71DmTPMNJpL)
+Changes: background removed
+
+kidsSet: "Amazon Brand - Spotted Zebra Girl's 3-Piece Sweater Cold Weather Hat, Scarf and Gloves Set, Blush Sparkle, Medium/Large (8-14)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81YL7T0RcRL)
+Changes: background removed
+
+shoe: "Klepe Men's Vulcansied PU White Sneakers-8 UK (42 EU) (9 US) (0709I/WHT)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61ISStITwEL)
+Changes: background removed
+
+boots: "Amazon Brand: Find mens ankle boots" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71+OP3nP9EL)
+Changes: background removed
+
+boots2: "find. - Chunky Leather Boat, Stivali Chukka Uomo" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81CDtvJirnL)
+Changes: background removed
+
+bag: "Amazon Brand - The Fix Preston Leather Travel Tote Bag, cognac" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 91skGz-JTtL)
+Changes: background removed
+
+glasses: "Sunglasses Paradise Montures de lunettes, Multicolore (Matt Demi/Brown 001), 50" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61xcqjjUHXL)
+Changes: background removed
+
+shirtRed: "Hemd" by Ryj
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Hemd.jpg
+Changes: background removed, recolored
+
+shirtGreen: "Hemd" by Ryj
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Hemd.jpg
+Changes: background removed, recolored
+
+shirtYellow: "Hemd" by Ryj
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Hemd.jpg
+Changes: background removed, recolored
+
+trousersNavy: "Broek , U.S., khaki - Vrijheidsmuseum Groesbeek 3.1.382" by Chris Booms
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Broek_,_U.S.,_khaki_-_Vrijheidsmuseum_Groesbeek_3.1.382.jpg
+Changes: background removed, recolored
+
+teeBlack: "02123jfClothes shirts pants in Philippinesfvf 05" by Judgefloro
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_05.jpg
+Changes: background removed, recolored, print removed
+
+dressNavy: "Avondjurk, circa 1955 - Vrijheidsmuseum Groesbeek 3.2.349" by Chris Booms
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Avondjurk,_circa_1955_-_Vrijheidsmuseum_Groesbeek_3.2.349.jpg
+Changes: background removed, recolored
+
+shoeRed: "Amazon Brand - find. Women’s Sneakers Retro Low-Top Red US 10.5" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71oFF0+UhCL)
+Changes: background removed
+
+jeansBlack: "Byxor, jeans, för kvinna, av diagonalkypertvävd bomull, indigofärgad varp med vitt inslag - Nordiska museet - NM.0305556 (2)" by Elisabeth Eriksson
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Byxor,_jeans,_f%C3%B6r_kvinna,_av_diagonalkypertv%C3%A4vd_bomull,_indigof%C3%A4rgad_varp_med_vitt_inslag_-_Nordiska_museet_-_NM.0305556_(2).jpg
+Changes: background removed, recolored
+
+cardiganNavy: "Kofta, cardigan, av beige lammull - Nordiska museet - NM.0271391 (1)" by Elisabeth Eriksson
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://commons.wikimedia.org/wiki/File:Kofta,_cardigan,_av_beige_lammull_-_Nordiska_museet_-_NM.0271391_(1).jpg
+Changes: background removed, recolored
+
+bagBrown: "Amazon Brand - The Fix Preston Leather Travel Tote Bag, cognac" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 91skGz-JTtL)
+Changes: background removed, recolored

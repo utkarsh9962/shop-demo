@@ -1,0 +1,171 @@
+Photo credits
+
+package: "AmazonBasics Moving Boxes with Handles - Medium, 10-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81RjmiH-DgL)
+Changes: background removed
+
+hammer: "AmazonBasics Hickory Wood Handle Claw Hammer - 16 oz." by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71vjuCg3SwL)
+Changes: background removed
+
+bolt: "Delta (Dacromet)" by Рыбин ВВ
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Delta_(Dacromet).jpg
+Changes: background removed, one piece cut from the photo, brightened
+
+boltBig: "Delta (Dacromet)" by Рыбин ВВ
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Delta_(Dacromet).jpg
+Changes: background removed, one piece cut from the photo, brightened
+
+boltShort: "Delta (Dacromet)" by Рыбин ВВ
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Delta_(Dacromet).jpg
+Changes: background removed, one piece cut from the photo, brightened
+
+nut: "Delta (Dacromet)" by Рыбин ВВ
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Delta_(Dacromet).jpg
+Changes: background removed, one piece cut from the photo, brightened
+
+washer: "Delta (Dacromet)" by Рыбин ВВ
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Delta_(Dacromet).jpg
+Changes: background removed, one piece cut from the photo, brightened
+
+screws: "Holzschraube" by Dmitry Makeev
+License: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Holzschraube.jpg
+Changes: background removed, one screw shown three times
+
+nails: "Styropornägel" by sarang
+License: Public domain
+Source: https://commons.wikimedia.org/wiki/File:Styroporn%C3%A4gel.jpg
+Changes: background removed
+
+drill: "Bare-Tool Denali 565026 18-Volt Cordless 3/8-Inch Drill/Driver (Tool Only, No Battery)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71Ob+gJaanS)
+Changes: background removed, brand mark removed
+
+screwdriver: "Denali 12-Piece Screwdriver Set" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81SVdP0ZsSS)
+Changes: background removed
+
+wrench: "Denali 3-Piece Adjustable Wrench Set" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81aBroHJYqS)
+Changes: background removed
+
+pliers: "AmazonBasics High Leverage Combination Pliers - 9-Inch (Renewed)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 612U+YHgLQL)
+Changes: background removed
+
+saw: "Eono by Amazon 7 Inch Folding Hand Saw, Camping/Pruning Saw with Sharp Blade Solid Grip(RED)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61o954HWXdL)
+Changes: background removed, brand mark removed
+
+knife: "AmazonBasics – Universalmesser, Klappmesser, strapazierfähig, mit Gurtschneider und Platz für Ersatzklinge" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 713tvWjOW9L)
+Changes: background removed, brand mark removed
+
+ruler: "AmazonBasics Self-Locking Tape Measure - 16-Feet (5-Meters), Inch/Metric Scale, MID Accuracy" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71eNqsxcxiL)
+Changes: background removed, brand mark removed
+
+gloves: "AmazonCommercial 13G Nylon & Foam Nitrile Gloves (Grey/Back), Size XL, 3 Pairs" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81Z74dsnYqL)
+Changes: background removed, brand mark removed
+
+faucet: "AmazonBasics Robinet de cuisine classique avec pulvérisateur chrome poli" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 51LUaiEC5zL)
+Changes: background removed
+
+shower: "AmazonBasics Rain Shower Head - Round, 6-Inch (15 cm) - Polished Chrome" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71wOCx1LDoL)
+Changes: background removed
+
+showerHose: "AmazonBasics Standard Shower Hose, Polished Chrome" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81TdbUgVqhL)
+Changes: background removed
+
+fillValve: "AmazonBasics AB-T104 Universal Toilet Fill Valve (Renewed)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 71fsJXo7gLL)
+Changes: background removed
+
+tape: "A roll of beige masking tape partially unwound,…" by WordPress Photo Directory
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://wordpress.org/photos/photo/38768c59e6/
+Changes: background removed, recolored
+
+bulb: "AmazonBasics 60 Watt Equivalent, Soft White, Dimmable, 15,000 Hour Lifetime, A19 LED Light Bulb, 16-Pack (Renewed)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61s7ydtXNEL)
+Changes: background removed, brand mark removed
+
+cable: "AmazonBasics 16/3 Vinyl Outdoor Extension Cord | Orange, 100-Foot" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 81DT3WFI4ZL)
+Changes: background removed
+
+powerStrip: "AmazonBasics 6-Outlet Surge Protector Power Cord Strip, 790 Joule, White, 10-Pack (Renewed)" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61UY55f-X7L)
+Changes: background removed
+
+switchPlate: "AmazonBasics Single Toggle Wall Plate, Oil Rubbed Bronze, 3-Pack" by Amazon.com (Amazon Berkeley Objects)
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://amazon-berkeley-objects.s3.amazonaws.com/index.html (image 61ivB83P95L)
+Changes: background removed
+
+paintWhite: "Barva syntetická Industrol 2" by John commons
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Barva_syntetick%C3%A1_Industrol_2.jpg
+Changes: background removed, third-party label covered with a plain one
+
+paintBucket: "Barva syntetická Industrol 2" by John commons
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Barva_syntetick%C3%A1_Industrol_2.jpg
+Changes: background removed, third-party label covered with a plain one
+
+brush: "A bright red paintbrush" by Shixart1985
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:A_bright_red_paintbrush.jpg
+Changes: background removed
+
+roller: "Off for a while (43337327881)" by Rolf Dietrich Brecher from Germany
+License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Off_for_a_while_(43337327881).jpg
+Changes: background removed
+
+paintersTape: "Bed bug barrier curled duct tape over masking tape" by OtuaB
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Bed_bug_barrier_curled_duct_tape_over_masking_tape.JPG
+Changes: background removed, print removed
+
+paintNavy: "Barva syntetická Industrol 2" by John commons
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Barva_syntetick%C3%A1_Industrol_2.jpg
+Changes: background removed, third-party label covered with a plain one
+
+paintSage: "Barva syntetická Industrol 2" by John commons
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Barva_syntetick%C3%A1_Industrol_2.jpg
+Changes: background removed, third-party label covered with a plain one
+
+paintRed: "Barva syntetická Industrol 2" by John commons
+License: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Barva_syntetick%C3%A1_Industrol_2.jpg
+Changes: background removed, third-party label covered with a plain one
